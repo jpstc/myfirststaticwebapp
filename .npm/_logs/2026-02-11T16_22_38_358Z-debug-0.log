@@ -1,0 +1,32 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@10.7.0
+2 info using node@v20.14.0
+3 silly config:load:file:/usr/lib/node_modules/npm/npmrc
+4 silly config:load:file:/home/janata/.npmrc
+5 silly config:load:file:/usr/etc/npmrc
+6 verbose title npm run build
+7 verbose argv "run" "build"
+8 verbose logfile logs-max:10 dir:/home/janata/.npm/_logs/2026-02-11T16_22_38_358Z-
+9 verbose logfile /home/janata/.npm/_logs/2026-02-11T16_22_38_358Z-debug-0.log
+10 silly logfile done cleaning log files
+11 verbose stack Error: Could not read package.json: Error: ENOENT: no such file or directory, open '/home/janata/package.json'
+11 verbose stack     at async open (node:internal/fs/promises:636:25)
+11 verbose stack     at async readFile (node:internal/fs/promises:1246:14)
+11 verbose stack     at async PackageJson.load (/usr/lib/node_modules/npm/node_modules/@npmcli/package-json/lib/index.js:129:31)
+11 verbose stack     at async PackageJson.normalize (/usr/lib/node_modules/npm/node_modules/@npmcli/package-json/lib/index.js:115:5)
+11 verbose stack     at async RunScript.run (/usr/lib/node_modules/npm/lib/commands/run-script.js:55:27)
+11 verbose stack     at async module.exports (/usr/lib/node_modules/npm/lib/cli/entry.js:74:5)
+12 verbose cwd /home/janata
+13 verbose Linux 6.1.91.1-microsoft-standard
+14 verbose node v20.14.0
+15 verbose npm  v10.7.0
+16 error code ENOENT
+17 error syscall open
+18 error path /home/janata/package.json
+19 error errno -2
+20 error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/home/janata/package.json'
+21 error enoent This is related to npm not being able to find a file.
+21 error enoent
+22 verbose exit -2
+23 verbose code -2
+24 error A complete log of this run can be found in: /home/janata/.npm/_logs/2026-02-11T16_22_38_358Z-debug-0.log

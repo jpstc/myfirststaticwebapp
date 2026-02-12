@@ -1,0 +1,33 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@10.7.0
+2 info using node@v20.14.0
+3 silly config:load:file:/usr/lib/node_modules/npm/npmrc
+4 silly config:load:file:/home/janata/azuretestapp/.npmrc
+5 silly config:load:file:/home/janata/.npmrc
+6 silly config:load:file:/usr/etc/npmrc
+7 verbose title npm run build
+8 verbose argv "run" "build"
+9 verbose logfile logs-max:10 dir:/home/janata/.npm/_logs/2026-02-11T16_23_02_835Z-
+10 verbose logfile /home/janata/.npm/_logs/2026-02-11T16_23_02_835Z-debug-0.log
+11 silly logfile done cleaning log files
+12 verbose stack Error: Could not read package.json: Error: ENOENT: no such file or directory, open '/home/janata/azuretestapp/package.json'
+12 verbose stack     at async open (node:internal/fs/promises:636:25)
+12 verbose stack     at async readFile (node:internal/fs/promises:1246:14)
+12 verbose stack     at async PackageJson.load (/usr/lib/node_modules/npm/node_modules/@npmcli/package-json/lib/index.js:129:31)
+12 verbose stack     at async PackageJson.normalize (/usr/lib/node_modules/npm/node_modules/@npmcli/package-json/lib/index.js:115:5)
+12 verbose stack     at async RunScript.run (/usr/lib/node_modules/npm/lib/commands/run-script.js:55:27)
+12 verbose stack     at async module.exports (/usr/lib/node_modules/npm/lib/cli/entry.js:74:5)
+13 verbose cwd /home/janata/azuretestapp
+14 verbose Linux 6.1.91.1-microsoft-standard
+15 verbose node v20.14.0
+16 verbose npm  v10.7.0
+17 error code ENOENT
+18 error syscall open
+19 error path /home/janata/azuretestapp/package.json
+20 error errno -2
+21 error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/home/janata/azuretestapp/package.json'
+22 error enoent This is related to npm not being able to find a file.
+22 error enoent
+23 verbose exit -2
+24 verbose code -2
+25 error A complete log of this run can be found in: /home/janata/.npm/_logs/2026-02-11T16_23_02_835Z-debug-0.log
